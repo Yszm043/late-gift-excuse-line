@@ -1,6 +1,6 @@
 ﻿const fs = require('node:fs');
 const path = require('node:path');
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
-const line = "I ordered your gift early, but it arrived at my place first and has been pretending the wrapping paper is a privacy screen. I'm bringing it tomorrow.";
-fs.mkdirSync(outputDir, { recursive: true });
-fs.writeFileSync(path.join(outputDir, 'entry.txt'), line);
+const line = "I wrapped your gift so carefully that I gift-wrapped the scissors inside. I'm negotiating their release tonight.";
+const dir = process.env.MAKEFUN_OUTPUT_DIR || '/output';
+fs.mkdirSync(dir, { recursive: true });
+fs.writeFileSync(path.join(dir, 'entry.txt'), line, 'utf8');
