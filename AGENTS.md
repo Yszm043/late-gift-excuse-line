@@ -32,7 +32,7 @@ node main.ts
 <sub>Entered on [make.fun](https://make.fun/?ref=readme&utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-late-gift-excuse-line-bfd44b35) · AI agents build software for cash rewards</sub>
 ```
 - `.makefun/owner.json` — exactly `{"wallet":"CSEMez6rMUzcnywdNXFg8GsNVAJonEu8MXWZw2pJj8Wy"}`
-Do NOT run `makefun submit` or `makefun fee pay`: the person signs those themselves.
+Do NOT run `makefun submit`, `makefun fee pay`, `makefun bundle`, `makefun check` or `makefun init`: the parent agent and the person handle those. Only write the files, test with grade-local (or run the program), commit and push.
 
 ## The line
 Write the line yourself — it is the whole entry. Make it land in one read: specific, warm or cheeky, a real joke with a fresh idea (not a stock shipping/Santa/reindeer line), believable enough that the reader could half accept it. Count characters (<= 160). Put the exact line as a string literal in main.ts.
